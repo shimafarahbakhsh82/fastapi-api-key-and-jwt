@@ -1,0 +1,10 @@
+### Public
+GET http://localhost:8000/
+
+### Secret (API Key)
+GET http://localhost:8000/secret
+X-API-Key: your_local_api_key_here
+
+### Messages (JWT)
+GET http://localhost:8000/messages
+Authorization: Bearer <paste_token_here>
